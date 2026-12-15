@@ -1,0 +1,675 @@
+/*
+ * PHARVIO — Pharmacy Management & POS System
+ * Custom styles layered on top of Bootstrap 5.
+ *
+ * Palette:
+ *   Primary dark blue   #0d3b66 / #143b66 (sidebar, brand)
+ *   Accent red          #c81e2e (urgent / secondary actions)
+ *   Light backgrounds   #f4f7fb
+ */
+
+:root {
+    --pharvio-primary: #0d3b66;
+    --pharvio-primary-dark: #092a4a;
+    --pharvio-accent: #c81e2e;
+    --pharvio-light: #f4f7fb;
+    --pharvio-border: #e2e8f0;
+    --pharvio-sidebar-width: 250px;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
+    background-color: var(--pharvio-light);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ---------- Layout ---------- */
+
+.pharvio-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.pharvio-sidebar {
+    width: var(--pharvio-sidebar-width);
+    background: linear-gradient(180deg, var(--pharvio-primary-dark), var(--pharvio-primary));
+    color: #cdd9e6;
+    flex-shrink: 0;
+    transition: margin-left 0.25s ease-in-out;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    z-index: 1030;
+}
+
+.pharvio-sidebar .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 1rem 1.15rem;
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pharvio-sidebar .brand .bi {
+    font-size: 1.5rem;
+    color: #7fb3e0;
+}
+
+.pharvio-sidebar .nav-section {
+    padding: 0.85rem 1.15rem 0.3rem;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #7f94ad;
+}
+
+.pharvio-sidebar .nav-link {
+    color: #b9c8d8;
+    padding: 0.55rem 1.15rem;
+    font-size: 0.92rem;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    border-left: 3px solid transparent;
+}
+
+.pharvio-sidebar .nav-link:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.pharvio-sidebar .nav-link.active {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+    border-left-color: #7fb3e0;
+}
+
+.pharvio-sidebar .nav-link .bi {
+    font-size: 1.05rem;
+}
+
+.pharvio-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.pharvio-topbar {
+    background: #fff;
+    border-bottom: 1px solid var(--pharvio-border);
+    padding: 0.6rem 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.pharvio-content {
+    padding: 1.5rem 1.25rem 2rem;
+    flex: 1;
+}
+
+.page-title {
+    font-weight: 600;
+    color: var(--pharvio-primary-dark);
+}
+
+/* ---------- Cards ---------- */
+
+.card {
+    border: 1px solid var(--pharvio-border);
+    border-radius: 0.6rem;
+    box-shadow: 0 1px 2px rgba(13, 59, 102, 0.05);
+}
+
+.card-header {
+    background: #fff;
+    border-bottom: 1px solid var(--pharvio-border);
+    font-weight: 600;
+    color: var(--pharvio-primary-dark);
+}
+
+.stat-card {
+    border-left: 4px solid var(--pharvio-primary);
+}
+
+.stat-card .stat-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--pharvio-primary-dark);
+}
+
+.stat-card .stat-label {
+    font-size: 0.82rem;
+    color: #6c7d92;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-pharvio {
+    background: var(--pharvio-primary);
+    border-color: var(--pharvio-primary);
+    color: #fff;
+}
+
+.btn-pharvio:hover {
+    background: var(--pharvio-primary-dark);
+    border-color: var(--pharvio-primary-dark);
+    color: #fff;
+}
+
+.btn-pharvio-accent {
+    background: var(--pharvio-accent);
+    border-color: var(--pharvio-accent);
+    color: #fff;
+}
+
+.btn-pharvio-accent:hover {
+    background: #a21826;
+    border-color: #a21826;
+    color: #fff;
+}
+
+.btn-outline-pharvio {
+    border-color: var(--pharvio-primary);
+    color: var(--pharvio-primary);
+}
+
+.btn-outline-pharvio:hover {
+    background: var(--pharvio-primary);
+    border-color: var(--pharvio-primary);
+    color: #fff;
+}
+
+/* ---------- Tables ---------- */
+
+.table thead th {
+    background: #f8fafc;
+    color: var(--pharvio-primary-dark);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* ---------- Alerts / badges ---------- */
+
+.badge-pharvio-soft {
+    background: #eaf1f8;
+    color: var(--pharvio-primary);
+}
+
+.badge-pharvio-low {
+    background: #fdecea;
+    color: var(--pharvio-accent);
+}
+
+/* ---------- Sidebar toggle (mobile) ---------- */
+
+.pharvio-sidebar.collapsed {
+    margin-left: calc(var(--pharvio-sidebar-width) * -1);
+}
+
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1025;
+}
+
+.sidebar-overlay.show {
+    display: block;
+}
+
+@media (max-width: 991.98px) {
+    .pharvio-sidebar {
+        margin-left: calc(var(--pharvio-sidebar-width) * -1);
+        position: fixed;
+    }
+
+    .pharvio-sidebar.show {
+        margin-left: 0;
+    }
+}
+
+@media (min-width: 992px) {
+    .sidebar-overlay {
+        display: none !important;
+    }
+}
+
+/* ---------- Error pages ---------- */
+
+.error-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+    background: var(--pharvio-light);
+}
+
+.error-page .error-code {
+    font-size: 5rem;
+    font-weight: 800;
+    color: var(--pharvio-primary);
+    line-height: 1;
+}
+
+.error-page .bi {
+    font-size: 3.5rem;
+    color: var(--pharvio-accent);
+}
+
+/* ---------- Exception debug page ---------- */
+
+.exception-page {
+    padding: 2rem;
+    font-family: "Cascadia Code", Consolas, monospace;
+}
+
+.exception-page pre {
+    background: #0d1b2a;
+    color: #d6e4f0;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    font-size: 0.82rem;
+}
+
+/* ---------- Misc ---------- */
+
+.footer-note {
+    text-align: center;
+    color: #8aa0b6;
+    font-size: 0.8rem;
+    padding: 1rem 0 0.5rem;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* ---------- Authentication pages ---------- */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    background: linear-gradient(135deg, var(--pharvio-light), #e3f0ff);
+}
+
+.auth-wrapper {
+    width: 100%;
+    max-width: 420px;
+}
+
+.auth-card {
+    border: 0;
+    border-radius: 1rem;
+    padding: 2rem;
+    border-top: 4px solid var(--pharvio-primary);
+}
+
+.auth-brand {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.auth-brand .brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 0.9rem;
+    background: var(--pharvio-primary);
+    color: #fff;
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.auth-brand .brand-name {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--pharvio-primary);
+}
+
+/* ---------- Avatar & misc components ---------- */
+
+.avatar-initial {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--pharvio-primary);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    flex-shrink: 0;
+}
+
+.avatar-initial.avatar-lg {
+    width: 48px;
+    height: 48px;
+    font-size: 1.25rem;
+    border-radius: 0.9rem;
+}
+
+.stat-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 0.75rem;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.text-bg-pharvio {
+    background-color: var(--pharvio-primary);
+    color: #fff;
+}
+
+/* ---------- Sidebar enhancements ---------- */
+
+.avatar-initial.avatar-sm {
+    width: 30px;
+    height: 30px;
+    font-size: 0.8rem;
+}
+
+.sidebar-user {
+    padding: 0.75rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+@media (min-width: 992px) {
+    .pharvio-sidebar .sidebar-user {
+        margin-top: auto;
+    }
+}
+
+/* ---------- Topbar ---------- */
+
+.topbar-title {
+    white-space: nowrap;
+}
+
+.topbar-clock {
+    font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Breadcrumbs ---------- */
+
+.breadcrumb-bar {
+    padding: 0.5rem 1.25rem;
+    background: var(--pharvio-light);
+    border-bottom: 1px solid #e0e6ec;
+}
+
+.breadcrumb-bar .breadcrumb {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+}
+
+.breadcrumb-bar a {
+    color: var(--pharvio-primary-dark);
+    text-decoration: none;
+}
+
+.breadcrumb-bar a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- KPI cards ---------- */
+
+.card-kpi {
+    transition: box-shadow 0.15s;
+}
+
+.card-kpi:hover {
+    box-shadow: 0 0.25rem 0.75rem rgba(0,0,0,0.08);
+}
+
+.kpi-value {
+    font-size: 1.35rem;
+    line-height: 1.2;
+}
+
+.kpi-label {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+/* ---------- Quick actions ---------- */
+
+.quick-action {
+    transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.quick-action:hover {
+    box-shadow: 0 0.25rem 0.75rem rgba(0,0,0,0.08);
+    transform: translateY(-1px);
+}
+
+/* ---------- Notification bell ---------- */
+
+.notif-dropdown-menu {
+    max-height: 400px;
+    overflow: hidden;
+}
+
+.dropdown-scroll {
+    max-height: 310px;
+    overflow-y: auto;
+}
+
+.list-group-item-primary {
+    background-color: #e8f0fe;
+}
+
+/* ---------- Phase 14 — Report cards & print layout ---------- */
+
+.report-card {
+    transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.report-card:hover {
+    box-shadow: 0 0.25rem 0.75rem rgba(0,0,0,0.08);
+    transform: translateY(-2px);
+}
+
+.report-print-header {
+    display: none;
+}
+
+/* ---------- AI Assistant (Phase 15) ---------- */
+
+.ai-chat {
+    height: 58vh;
+    min-height: 320px;
+    overflow-y: auto;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    background: #fbfcfe;
+}
+
+.ai-message {
+    display: flex;
+    gap: 0.6rem;
+    max-width: 82%;
+}
+
+.ai-message.ai-user {
+    align-self: flex-end;
+    flex-direction: row-reverse;
+}
+
+.ai-message.ai-assistant {
+    align-self: flex-start;
+}
+
+.ai-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1rem;
+}
+
+.ai-message.ai-assistant .ai-avatar {
+    background: var(--pharvio-light);
+    color: var(--pharvio-primary);
+    border: 1px solid var(--pharvio-border);
+}
+
+.ai-message.ai-user .ai-avatar {
+    background: var(--pharvio-primary);
+    color: #fff;
+}
+
+.ai-bubble,
+.ai-bubble-user {
+    padding: 0.6rem 0.85rem;
+    border-radius: 0.8rem;
+    font-size: 0.92rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+    line-height: 1.5;
+}
+
+.ai-bubble {
+    background: #fff;
+    border: 1px solid var(--pharvio-border);
+    border-top-left-radius: 0.15rem;
+    color: #1f2937;
+}
+
+.ai-bubble-user {
+    background: var(--pharvio-primary);
+    color: #fff;
+    border-top-right-radius: 0.15rem;
+}
+
+.ai-typing {
+    display: inline-flex;
+    gap: 4px;
+    padding: 0.2rem 0.1rem;
+}
+
+.ai-typing i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--pharvio-primary);
+    opacity: 0.4;
+    animation: ai-blink 1.2s infinite;
+}
+
+.ai-typing i:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.ai-typing i:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes ai-blink {
+    0%, 80%, 100% { opacity: 0.25; }
+    40% { opacity: 1; }
+}
+
+.ai-input {
+    resize: none;
+    min-height: 46px;
+    max-height: 140px;
+}
+
+@media (max-width: 767.98px) {
+    .ai-message {
+        max-width: 96%;
+    }
+}
+
+@media print {
+    .pharvio-sidebar,
+    .sidebar-overlay,
+    .pharvio-topbar,
+    .breadcrumb-bar,
+    .report-filter-form,
+    .footer-note,
+    .btn,
+    .card-kpi {
+        display: none !important;
+    }
+
+    .pharvio-wrapper {
+        display: block;
+    }
+
+    .pharvio-main {
+        margin: 0;
+        padding: 0;
+        flex: none;
+    }
+
+    .pharvio-content {
+        padding: 0;
+    }
+
+    .report-print-header {
+        display: block;
+        margin-bottom: 1rem;
+    }
+
+    .card {
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    body {
+        font-size: 11pt;
+        background: #fff;
+    }
+
+    .table td,
+    .table th {
+        font-size: 10pt;
+        white-space: nowrap;
+    }
+}
