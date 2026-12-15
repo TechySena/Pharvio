@@ -1,0 +1,24 @@
+[15-Sep-2026 16:34:45 Africa/Accra] PHP Fatal error:  Uncaught Error: Call to undefined function e() in C:\xampp\htdocs\pharvio\resources\views\errors\exception.php:11
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Core\ErrorHandler.php(87): include()
+#1 C:\xampp\htdocs\pharvio\app\Core\ErrorHandler.php(52): Pharvio\Core\ErrorHandler->renderDebug(Object(Error))
+#2 [internal function]: Pharvio\Core\ErrorHandler->handleException(Object(Error))
+#3 {main}
+  thrown in C:\xampp\htdocs\pharvio\resources\views\errors\exception.php on line 11
+[16-Sep-2026 15:04:24 Africa/Accra] Purchase receive failed: Undefined array key "batch_number"
+[16-Sep-2026 15:07:40 Africa/Accra] Purchase receive failed: Undefined array key "batch_number"
+[16-Sep-2026 15:10:24 Africa/Accra] Purchase receive failed: Undefined array key "batch_number"
+[16-Sep-2026 15:11:20 Africa/Accra] Purchase receive failed: Undefined array key "batch_number"
+[16-Sep-2026 15:12:40 Africa/Accra] Purchase receive failed: Undefined array key "batch_number"
+[16-Sep-2026 16:07:09 Africa/Accra] PHP Fatal error:  Cannot redeclare response() (previously declared in C:\xampp\htdocs\pharvio\config\bootstrap.php:37) in C:\xampp\htdocs\pharvio\config\bootstrap.php on line 37
+[16-Sep-2026 18:11:43 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34
+[16-Sep-2026 18:11:43 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34
+[16-Sep-2026 18:11:43 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34
+[16-Sep-2026 18:11:43 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34
+[16-Sep-2026 18:11:43 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34
+[16-Sep-2026 18:11:44 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34
+[16-Sep-2026 18:11:44 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34
+[16-Sep-2026 18:11:44 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34
+[16-Sep-2026 18:12:50 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34
+[16-Sep-2026 18:12:50 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34
+[16-Sep-2026 18:12:50 Africa/Accra] PHP Fatal error:  Declaration of Pharvio\Controllers\ReportController::view(): void must be compatible with Pharvio\Controllers\BaseController::view(string $view, array $data = [], array $options = []): void in C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php on line 34

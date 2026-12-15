@@ -1,0 +1,649 @@
+[2026-09-15 16:34:45] Call to undefined function Pharvio\Controllers\view() in C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php:17
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Controllers\HomeController.php(35): Pharvio\Controllers\BaseController->view('home', Array)
+#1 [internal function]: Pharvio\Controllers\HomeController->index()
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(140): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#4 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/', false)
+#5 {main}
+[2026-09-15 17:24:27] session_regenerate_id(): Session ID cannot be regenerated after headers have already been sent in C:\xampp\htdocs\pharvio\app\Core\Auth.php:145
+Stack trace:
+#0 [internal function]: Pharvio\Core\ErrorHandler->handleError(2, 'session_regener...', 'C:\\xampp\\htdocs...', 145)
+#1 C:\xampp\htdocs\pharvio\app\Core\Auth.php(145): session_regenerate_id(true)
+#2 C:\xampp\htdocs\pharvio\app\Controllers\AuthController.php(103): Pharvio\Core\Auth::login(1)
+#3 [internal function]: Pharvio\Controllers\AuthController->login()
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(144): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#6 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/login', false)
+#7 {main}
+[2026-09-15 17:40:12] SQLSTATE[42S22]: Column not found: 1247 Reference 'qty' not supported (reference to group function) in C:\xampp\htdocs\pharvio\app\Services\NotificationService.php:86
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\NotificationService.php(86): PDO->query('SELECT m.id, m....')
+#1 C:\xampp\htdocs\pharvio\app\Controllers\DashboardController.php(22): Pharvio\Services\NotificationService::syncStockAlerts()
+#2 [internal function]: Pharvio\Controllers\DashboardController->index()
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(144): call_user_func_array(Array, Array)
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#5 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/dashboard', false)
+#6 {main}
+[2026-09-15 17:40:45] SQLSTATE[42S22]: Column not found: 1247 Reference 'qty' not supported (reference to group function) in C:\xampp\htdocs\pharvio\app\Services\NotificationService.php:86
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\NotificationService.php(86): PDO->query('SELECT m.id, m....')
+#1 C:\xampp\htdocs\pharvio\app\Controllers\DashboardController.php(22): Pharvio\Services\NotificationService::syncStockAlerts()
+#2 [internal function]: Pharvio\Controllers\DashboardController->index()
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(144): call_user_func_array(Array, Array)
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#5 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/dashboard', false)
+#6 {main}
+[2026-09-15 17:40:51] SQLSTATE[42S22]: Column not found: 1247 Reference 'qty' not supported (reference to group function) in C:\xampp\htdocs\pharvio\app\Services\NotificationService.php:86
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\NotificationService.php(86): PDO->query('SELECT m.id, m....')
+#1 C:\xampp\htdocs\pharvio\app\Controllers\DashboardController.php(22): Pharvio\Services\NotificationService::syncStockAlerts()
+#2 [internal function]: Pharvio\Controllers\DashboardController->index()
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(144): call_user_func_array(Array, Array)
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#5 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/dashboard', false)
+#6 {main}
+[2026-09-15 17:40:51] SQLSTATE[42S22]: Column not found: 1247 Reference 'qty' not supported (reference to group function) in C:\xampp\htdocs\pharvio\app\Services\NotificationService.php:86
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\NotificationService.php(86): PDO->query('SELECT m.id, m....')
+#1 C:\xampp\htdocs\pharvio\app\Controllers\DashboardController.php(22): Pharvio\Services\NotificationService::syncStockAlerts()
+#2 [internal function]: Pharvio\Controllers\DashboardController->index()
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(144): call_user_func_array(Array, Array)
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#5 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/dashboard', false)
+#6 {main}
+[2026-09-15 17:44:13] Cannot use positional argument after named argument in C:\xampp\htdocs\pharvio\app\Core\Router.php:134
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Core\Router.php(134): call_user_func_array(Object(Closure), Array)
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#2 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/api/notificati...', true)
+#3 {main}
+[2026-09-15 17:46:16] Cannot use positional argument after named argument in C:\xampp\htdocs\pharvio\app\Core\Router.php:134
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Core\Router.php(134): call_user_func_array(Object(Closure), Array)
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#2 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/api/notificati...', true)
+#3 {main}
+[2026-09-15 18:03:05] Class "Auth" not found in C:\xampp\htdocs\pharvio\resources\views\medicines\index.php:21
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include()
+#1 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('medicines.index', Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php(43): Pharvio\Controllers\BaseController->view('medicines.index', Array)
+#3 [internal function]: Pharvio\Controllers\MedicineController->index()
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#6 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines', false)
+#7 {main}
+[2026-09-15 18:03:05] Class "Auth" not found in C:\xampp\htdocs\pharvio\resources\views\medicines\index.php:21
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include()
+#1 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('medicines.index', Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php(43): Pharvio\Controllers\BaseController->view('medicines.index', Array)
+#3 [internal function]: Pharvio\Controllers\MedicineController->index()
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#6 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines', false)
+#7 {main}
+[2026-09-15 18:03:05] Class "Auth" not found in C:\xampp\htdocs\pharvio\resources\views\medicines\index.php:21
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include()
+#1 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('medicines.index', Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php(43): Pharvio\Controllers\BaseController->view('medicines.index', Array)
+#3 [internal function]: Pharvio\Controllers\MedicineController->index()
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#6 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines', false)
+#7 {main}
+[2026-09-15 18:03:05] Class "Auth" not found in C:\xampp\htdocs\pharvio\resources\views\medicines\index.php:21
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include()
+#1 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('medicines.index', Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php(43): Pharvio\Controllers\BaseController->view('medicines.index', Array)
+#3 [internal function]: Pharvio\Controllers\MedicineController->index()
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#6 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines', false)
+#7 {main}
+[2026-09-15 18:03:05] Class "Auth" not found in C:\xampp\htdocs\pharvio\resources\views\medicines\index.php:21
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include()
+#1 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('medicines.index', Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php(43): Pharvio\Controllers\BaseController->view('medicines.index', Array)
+#3 [internal function]: Pharvio\Controllers\MedicineController->index()
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#6 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines', false)
+#7 {main}
+[2026-09-15 18:03:06] Class "Auth" not found in C:\xampp\htdocs\pharvio\resources\views\medicines\index.php:21
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include()
+#1 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('medicines.index', Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php(43): Pharvio\Controllers\BaseController->view('medicines.index', Array)
+#3 [internal function]: Pharvio\Controllers\MedicineController->index()
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#6 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines', false)
+#7 {main}
+[2026-09-15 18:03:06] Class "Auth" not found in C:\xampp\htdocs\pharvio\resources\views\medicines\index.php:21
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include()
+#1 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('medicines.index', Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php(43): Pharvio\Controllers\BaseController->view('medicines.index', Array)
+#3 [internal function]: Pharvio\Controllers\MedicineController->index()
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#6 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines', false)
+#7 {main}
+[2026-09-15 18:03:06] Class "Auth" not found in C:\xampp\htdocs\pharvio\resources\views\medicines\index.php:21
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include()
+#1 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('medicines.index', Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php(43): Pharvio\Controllers\BaseController->view('medicines.index', Array)
+#3 [internal function]: Pharvio\Controllers\MedicineController->index()
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#6 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines', false)
+#7 {main}
+[2026-09-15 18:04:00] Class "Auth" not found in C:\xampp\htdocs\pharvio\resources\views\medicines\index.php:21
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include()
+#1 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('medicines.index', Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php(43): Pharvio\Controllers\BaseController->view('medicines.index', Array)
+#3 [internal function]: Pharvio\Controllers\MedicineController->index()
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#6 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines', false)
+#7 {main}
+[2026-09-16 14:50:22] Trying to access array offset on value of type bool in C:\xampp\htdocs\pharvio\tests\phase8_integration_test.php:208
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase8_integration_test.php(208): Pharvio\Core\ErrorHandler->handleError(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 208)
+#1 {main}
+[2026-09-16 14:50:51] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'role' in 'field list' in C:\xampp\htdocs\pharvio\tests\_debug_users.php:7
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\_debug_users.php(7): PDO->query('SELECT id, user...')
+#1 {main}
+[2026-09-16 14:56:34] Trying to access array offset on value of type bool in C:\xampp\htdocs\pharvio\tests\phase8_integration_test.php:213
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase8_integration_test.php(213): Pharvio\Core\ErrorHandler->handleError(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 213)
+#1 {main}
+[2026-09-16 14:58:40] Trying to access array offset on value of type bool in C:\xampp\htdocs\pharvio\tests\phase8_integration_test.php:216
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase8_integration_test.php(216): Pharvio\Core\ErrorHandler->handleError(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 216)
+#1 {main}
+[2026-09-16 15:01:31] Undefined variable $ch in C:\xampp\htdocs\pharvio\tests\_debug_login.php:39
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\_debug_login.php(39): Pharvio\Core\ErrorHandler->handleError(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 39)
+#1 {main}
+[2026-09-16 15:01:39] file_get_contents(C:\Users\Sena\AppData\Local\Temp/pharvio_dbg2.txt): Failed to open stream: No such file or directory in C:\xampp\htdocs\pharvio\tests\_debug_login.php:47
+Stack trace:
+#0 [internal function]: Pharvio\Core\ErrorHandler->handleError(2, 'file_get_conten...', 'C:\\xampp\\htdocs...', 47)
+#1 C:\xampp\htdocs\pharvio\tests\_debug_login.php(47): file_get_contents('C:\\Users\\Sena\\A...')
+#2 {main}
+[2026-09-16 15:03:17] Undefined array key "cost_price" in C:\xampp\htdocs\pharvio\resources\views\purchases\create.php:180
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\resources\views\purchases\create.php(180): Pharvio\Core\ErrorHandler->handleError(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 180)
+#1 [internal function]: {closure}(Array)
+#2 C:\xampp\htdocs\pharvio\resources\views\purchases\create.php(177): array_map(Object(Closure), Array)
+#3 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('purchases.creat...', Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Controllers\PurchaseController.php(69): Pharvio\Controllers\BaseController->view('purchases.creat...', Array)
+#6 [internal function]: Pharvio\Controllers\PurchaseController->create()
+#7 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#8 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#9 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/purchases/crea...', false)
+#10 {main}
+[2026-09-16 15:03:17] Trying to access array offset on value of type bool in C:\xampp\htdocs\pharvio\tests\phase8_integration_test.php:225
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase8_integration_test.php(225): Pharvio\Core\ErrorHandler->handleError(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 225)
+#1 {main}
+[2026-09-16 15:04:24] Undefined array key "cost_price" in C:\xampp\htdocs\pharvio\resources\views\purchases\create.php:180
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\resources\views\purchases\create.php(180): Pharvio\Core\ErrorHandler->handleError(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 180)
+#1 [internal function]: {closure}(Array)
+#2 C:\xampp\htdocs\pharvio\resources\views\purchases\create.php(177): array_map(Object(Closure), Array)
+#3 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('purchases.creat...', Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Controllers\PurchaseController.php(69): Pharvio\Controllers\BaseController->view('purchases.creat...', Array)
+#6 [internal function]: Pharvio\Controllers\PurchaseController->create()
+#7 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#8 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#9 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/purchases/crea...', false)
+#10 {main}
+[2026-09-16 15:05:19] Undefined array key "cost_price" in C:\xampp\htdocs\pharvio\resources\views\purchases\create.php:180
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\resources\views\purchases\create.php(180): Pharvio\Core\ErrorHandler->handleError(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 180)
+#1 [internal function]: {closure}(Array)
+#2 C:\xampp\htdocs\pharvio\resources\views\purchases\create.php(177): array_map(Object(Closure), Array)
+#3 C:\xampp\htdocs\pharvio\app\Helpers\helpers.php(191): include('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\pharvio\app\Controllers\BaseController.php(17): view('purchases.creat...', Array, Array)
+#5 C:\xampp\htdocs\pharvio\app\Controllers\PurchaseController.php(69): Pharvio\Controllers\BaseController->view('purchases.creat...', Array)
+#6 [internal function]: Pharvio\Controllers\PurchaseController->create()
+#7 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#8 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#9 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/purchases/crea...', false)
+#10 {main}
+[2026-09-16 15:08:37] Undefined array key "body" in C:\xampp\htdocs\pharvio\tests\_debug_login.php:35
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\_debug_login.php(35): Pharvio\Core\ErrorHandler->handleError(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 35)
+#1 {main}
+[2026-09-16 15:39:18] SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`pharvio`.`customer_payments`, CONSTRAINT `fk_cp_customer` FOREIGN KEY (`customer_id`) REFERENCES `customers` (`id`)) in C:\xampp\htdocs\pharvio\tests\phase9_integration_test.php:258
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase9_integration_test.php(258): PDOStatement->execute(Array)
+#1 {main}
+[2026-09-16 15:58:21] session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in C:\xampp\htdocs\pharvio\config\bootstrap.php:69
+Stack trace:
+#0 [internal function]: Pharvio\Core\ErrorHandler->handleError(2, 'session_set_coo...', 'C:\\xampp\\htdocs...', 69)
+#1 C:\xampp\htdocs\pharvio\config\bootstrap.php(69): session_set_cookie_params(Array)
+#2 C:\Users\Sena\AppData\Local\Temp\opencode\permcheck.php(2): require('C:\\xampp\\htdocs...')
+#3 {main}
+[2026-09-16 16:02:48] Undefined array key 0 in C:\xampp\htdocs\pharvio\tests\phase10_integration_test.php:196
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase10_integration_test.php(196): Pharvio\Core\ErrorHandler->handleError(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 196)
+#1 {main}
+[2026-09-16 16:03:22] Trying to access array offset on value of type bool in C:\xampp\htdocs\pharvio\tests\phase10_integration_test.php:250
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase10_integration_test.php(250): Pharvio\Core\ErrorHandler->handleError(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 250)
+#1 {main}
+[2026-09-16 16:04:14] Undefined array key "loc" in C:\Users\Sena\AppData\Local\Temp\opencode\dbgpos.php:59
+Stack trace:
+#0 C:\Users\Sena\AppData\Local\Temp\opencode\dbgpos.php(59): Pharvio\Core\ErrorHandler->handleError(2, 'Undefined array...', 'C:\\Users\\Sena\\A...', 59)
+#1 {main}
+[2026-09-16 16:36:19] Array to string conversion in C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php:99
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php(99): Pharvio\Core\ErrorHandler->handleError(2, 'Array to string...', 'C:\\xampp\\htdocs...', 99)
+#1 [internal function]: Pharvio\Controllers\ReturnController->store()
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#4 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/returns/store', false)
+#5 {main}
+[2026-09-16 16:36:20] Array to string conversion in C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php:99
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php(99): Pharvio\Core\ErrorHandler->handleError(2, 'Array to string...', 'C:\\xampp\\htdocs...', 99)
+#1 [internal function]: Pharvio\Controllers\ReturnController->store()
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#4 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/returns/store', false)
+#5 {main}
+[2026-09-16 16:36:20] Array to string conversion in C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php:99
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php(99): Pharvio\Core\ErrorHandler->handleError(2, 'Array to string...', 'C:\\xampp\\htdocs...', 99)
+#1 [internal function]: Pharvio\Controllers\ReturnController->store()
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#4 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/returns/store', false)
+#5 {main}
+[2026-09-16 16:36:20] Array to string conversion in C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php:99
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php(99): Pharvio\Core\ErrorHandler->handleError(2, 'Array to string...', 'C:\\xampp\\htdocs...', 99)
+#1 [internal function]: Pharvio\Controllers\ReturnController->store()
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#4 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/returns/store', false)
+#5 {main}
+[2026-09-16 16:36:20] Array to string conversion in C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php:99
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php(99): Pharvio\Core\ErrorHandler->handleError(2, 'Array to string...', 'C:\\xampp\\htdocs...', 99)
+#1 [internal function]: Pharvio\Controllers\ReturnController->store()
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#4 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/returns/store', false)
+#5 {main}
+[2026-09-16 16:36:20] Array to string conversion in C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php:99
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php(99): Pharvio\Core\ErrorHandler->handleError(2, 'Array to string...', 'C:\\xampp\\htdocs...', 99)
+#1 [internal function]: Pharvio\Controllers\ReturnController->store()
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#4 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/returns/store', false)
+#5 {main}
+[2026-09-16 16:40:17] session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in C:\xampp\htdocs\pharvio\config\bootstrap.php:69
+Stack trace:
+#0 [internal function]: Pharvio\Core\ErrorHandler->handleError(2, 'session_set_coo...', 'C:\\xampp\\htdocs...', 69)
+#1 C:\xampp\htdocs\pharvio\config\bootstrap.php(69): session_set_cookie_params(Array)
+#2 C:\Users\Sena\AppData\Local\Temp\opencode\dbg_returns.php(51): require('C:\\xampp\\htdocs...')
+#3 {main}
+[2026-09-16 16:40:55] Array to string conversion in C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php:99
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Controllers\ReturnController.php(99): Pharvio\Core\ErrorHandler->handleError(2, 'Array to string...', 'C:\\xampp\\htdocs...', 99)
+#1 [internal function]: Pharvio\Controllers\ReturnController->store()
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#4 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/returns/store', false)
+#5 {main}
+[2026-09-16 17:13:05] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'field list' in C:\xampp\htdocs\pharvio\app\Services\AccountingService.php:373
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\AccountingService.php(373): PDO->prepare('SELECT id, is_d...')
+#1 C:\xampp\htdocs\pharvio\app\Controllers\AccountingController.php(298): Pharvio\Services\AccountingService->deleteAccount(1)
+#2 [internal function]: Pharvio\Controllers\AccountingController->accountDelete(1, '1')
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#5 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/accounting/acc...', false)
+#6 {main}
+[2026-09-16 17:13:05] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'field list' in C:\xampp\htdocs\pharvio\app\Services\AccountingService.php:373
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\AccountingService.php(373): PDO->prepare('SELECT id, is_d...')
+#1 C:\xampp\htdocs\pharvio\app\Controllers\AccountingController.php(298): Pharvio\Services\AccountingService->deleteAccount(3)
+#2 [internal function]: Pharvio\Controllers\AccountingController->accountDelete(3, '3')
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#5 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/accounting/acc...', false)
+#6 {main}
+[2026-09-16 17:13:05] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'field list' in C:\xampp\htdocs\pharvio\app\Services\AccountingService.php:373
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\AccountingService.php(373): PDO->prepare('SELECT id, is_d...')
+#1 C:\xampp\htdocs\pharvio\app\Controllers\AccountingController.php(298): Pharvio\Services\AccountingService->deleteAccount(4)
+#2 [internal function]: Pharvio\Controllers\AccountingController->accountDelete(4, '4')
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#5 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('POST', '/accounting/acc...', false)
+#6 {main}
+[2026-09-16 17:13:05] SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\pharvio\tests\phase12_integration_test.php:366
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase12_integration_test.php(366): PDO->query('SELECT status F...')
+#1 {main}
+[2026-09-16 17:17:16] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id' in 'field list' in C:\Users\Sena\AppData\Local\Temp\opencode\dbg_acct_del2.php:14
+Stack trace:
+#0 C:\Users\Sena\AppData\Local\Temp\opencode\dbg_acct_del2.php(14): PDO->prepare('SELECT id, is_d...')
+#1 {main}
+[2026-09-16 17:47:22] SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'rows,
+                    COALESCE(SUM(p.basic_salary), 0)   AS total_basic,
+...' at line 1 in C:\xampp\htdocs\pharvio\app\Services\PayrollService.php:83
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\PayrollService.php(83): PDO->prepare('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\pharvio\app\Controllers\PayrollController.php(33): Pharvio\Services\PayrollService->list(Array, 1, 10)
+#2 [internal function]: Pharvio\Controllers\PayrollController->index()
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#4 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#5 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/payroll', false)
+#6 {main}
+[2026-09-17 00:42:01] session_regenerate_id(): Session ID cannot be regenerated after headers have already been sent in C:\xampp\htdocs\pharvio\app\Core\Auth.php:145
+Stack trace:
+#0 [internal function]: Pharvio\Core\ErrorHandler->handleError(2, 'session_regener...', 'C:\\xampp\\htdocs...', 145)
+#1 C:\xampp\htdocs\pharvio\app\Core\Auth.php(145): session_regenerate_id(true)
+#2 C:\xampp\htdocs\pharvio\tests\phase15_ai_test.php(186): Pharvio\Core\Auth::login(3)
+#3 {main}
+[2026-09-17 00:42:18] Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\pharvio\tests\phase15_ai_test.php:118) in C:\xampp\htdocs\pharvio\app\Core\Auth.php:160
+Stack trace:
+#0 [internal function]: Pharvio\Core\ErrorHandler->handleError(2, 'Cannot modify h...', 'C:\\xampp\\htdocs...', 160)
+#1 C:\xampp\htdocs\pharvio\app\Core\Auth.php(160): setcookie('pharvio_session', '', 1789563738, '/', '', false, true)
+#2 C:\xampp\htdocs\pharvio\tests\phase15_ai_test.php(187): Pharvio\Core\Auth::logout()
+#3 {main}
+[2026-09-17 00:42:37] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'where clause' in C:\xampp\htdocs\pharvio\app\Services\AiAssistantService.php:299
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\AiAssistantService.php(299): PDO->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\pharvio\app\Services\AiAssistantService.php(176): Pharvio\Services\AiAssistantService->scalar(Object(PDO), 'SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\pharvio\tests\phase15_ai_test.php(212): Pharvio\Services\AiAssistantService->buildContext()
+#3 {main}
+[2026-09-17 01:01:40] Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\pharvio\tests\phase16_security_test.php:143) in C:\xampp\htdocs\pharvio\app\Core\Auth.php:160
+Stack trace:
+#0 [internal function]: Pharvio\Core\ErrorHandler->handleError(2, 'Cannot modify h...', 'C:\\xampp\\htdocs...', 160)
+#1 C:\xampp\htdocs\pharvio\app\Core\Auth.php(160): setcookie('pharvio_session', '', 1789564900, '/', '', false, true)
+#2 C:\xampp\htdocs\pharvio\app\Core\Auth.php(36): Pharvio\Core\Auth::logout()
+#3 C:\xampp\htdocs\pharvio\tests\phase16_security_test.php(389): Pharvio\Core\Auth::check()
+#4 {main}
+[2026-09-17 01:25:02] Undefined array key "ledger" in C:\xampp\htdocs\pharvio\tests\phase17_test.php:484
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase17_test.php(484): Pharvio\Core\ErrorHandler->handleError(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 484)
+#1 {main}
+[2026-09-17 01:43:12] session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in C:\xampp\htdocs\pharvio\config\bootstrap.php:69
+Stack trace:
+#0 [internal function]: Pharvio\Core\ErrorHandler->handleError(2, 'session_set_coo...', 'C:\\xampp\\htdocs...', 69)
+#1 C:\xampp\htdocs\pharvio\config\bootstrap.php(69): session_set_cookie_params(Array)
+#2 C:\xampp\htdocs\pharvio\tests\phase18_final_review_test.php(21): require_once('C:\\xampp\\htdocs...')
+#3 {main}
+[2026-09-17 01:44:45] Undefined array key "days" in C:\xampp\htdocs\pharvio\app\Controllers\InventoryController.php:194
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Controllers\InventoryController.php(194): Pharvio\Core\ErrorHandler->handleError(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 194)
+#1 [internal function]: Pharvio\Controllers\InventoryController->expiring()
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#4 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/inventory/expi...', false)
+#5 {main}
+[2026-09-17 01:44:46] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'd.sdate' in 'field list' in C:\xampp\htdocs\pharvio\app\Services\ReportService.php:961
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(961): PDO->prepare('SELECT d.sdate ...')
+#1 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(170): Pharvio\Services\ReportService->all('SELECT d.sdate ...', Array)
+#2 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(133): Pharvio\Services\ReportService->reportSalesDaily('2026-09-01', '2026-09-17')
+#3 C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php(90): Pharvio\Services\ReportService->run('sales-daily', '2026-09-01', '2026-09-17')
+#4 [internal function]: Pharvio\Controllers\ReportController->export()
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#6 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#7 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/reports/export', false)
+#8 {main}
+[2026-09-17 01:44:57] Attempt to read property "code" on array in C:\xampp\htdocs\pharvio\tests\phase18_final_review_test.php:565
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase18_final_review_test.php(565): Pharvio\Core\ErrorHandler->handleError(2, 'Attempt to read...', 'C:\\xampp\\htdocs...', 565)
+#1 {main}
+[2026-09-17 01:45:22] Undefined array key "days" in C:\xampp\htdocs\pharvio\app\Controllers\InventoryController.php:194
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Controllers\InventoryController.php(194): Pharvio\Core\ErrorHandler->handleError(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 194)
+#1 [internal function]: Pharvio\Controllers\InventoryController->expiring()
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#4 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/inventory/expi...', false)
+#5 {main}
+[2026-09-17 01:46:22] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'd.sdate' in 'field list' in C:\xampp\htdocs\pharvio\app\Services\ReportService.php:961
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(961): PDO->prepare('SELECT d.sdate ...')
+#1 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(170): Pharvio\Services\ReportService->all('SELECT d.sdate ...', Array)
+#2 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(133): Pharvio\Services\ReportService->reportSalesDaily('2026-09-01', '2026-09-17')
+#3 C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php(90): Pharvio\Services\ReportService->run('sales-daily', '2026-09-01', '2026-09-17')
+#4 [internal function]: Pharvio\Controllers\ReportController->export()
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#6 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#7 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/reports/export', false)
+#8 {main}
+[2026-09-17 01:46:30] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'd.sdate' in 'field list' in C:\xampp\htdocs\pharvio\app\Services\ReportService.php:961
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(961): PDO->prepare('SELECT d.sdate ...')
+#1 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(170): Pharvio\Services\ReportService->all('SELECT d.sdate ...', Array)
+#2 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(133): Pharvio\Services\ReportService->reportSalesDaily('2026-09-01', '2026-09-17')
+#3 C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php(90): Pharvio\Services\ReportService->run('sales-daily', '2026-09-01', '2026-09-17')
+#4 [internal function]: Pharvio\Controllers\ReportController->export()
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#6 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#7 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/reports/export', false)
+#8 {main}
+[2026-09-17 10:24:07] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'd.sdate' in 'field list' in C:\xampp\htdocs\pharvio\app\Services\ReportService.php:961
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(961): PDO->prepare('SELECT d.sdate ...')
+#1 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(170): Pharvio\Services\ReportService->all('SELECT d.sdate ...', Array)
+#2 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(133): Pharvio\Services\ReportService->reportSalesDaily('2026-09-01', '2026-09-17')
+#3 C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php(90): Pharvio\Services\ReportService->run('sales-daily', '2026-09-01', '2026-09-17')
+#4 [internal function]: Pharvio\Controllers\ReportController->export()
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#6 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#7 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/reports/export', false)
+#8 {main}
+[2026-09-17 10:24:19] Attempt to read property "code" on array in C:\xampp\htdocs\pharvio\tests\phase18_final_review_test.php:565
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\tests\phase18_final_review_test.php(565): Pharvio\Core\ErrorHandler->handleError(2, 'Attempt to read...', 'C:\\xampp\\htdocs...', 565)
+#1 {main}
+[2026-09-17 10:27:08] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'd.sdate' in 'field list' in C:\xampp\htdocs\pharvio\app\Services\ReportService.php:961
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(961): PDO->prepare('SELECT d.sdate ...')
+#1 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(170): Pharvio\Services\ReportService->all('SELECT d.sdate ...', Array)
+#2 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(133): Pharvio\Services\ReportService->reportSalesDaily('2026-09-01', '2026-09-17')
+#3 C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php(90): Pharvio\Services\ReportService->run('sales-daily', '2026-09-01', '2026-09-17')
+#4 [internal function]: Pharvio\Controllers\ReportController->export()
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#6 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#7 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/reports/export', false)
+#8 {main}
+[2026-09-17 10:27:08] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'd.sdate' in 'field list' in C:\xampp\htdocs\pharvio\app\Services\ReportService.php:961
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(961): PDO->prepare('SELECT d.sdate ...')
+#1 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(170): Pharvio\Services\ReportService->all('SELECT d.sdate ...', Array)
+#2 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(133): Pharvio\Services\ReportService->reportSalesDaily('2026-08-19', '2026-09-17')
+#3 C:\xampp\htdocs\pharvio\app\Controllers\ReportController.php(90): Pharvio\Services\ReportService->run('sales-daily', '2026-08-19', '2026-09-17')
+#4 [internal function]: Pharvio\Controllers\ReportController->export()
+#5 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#6 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#7 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/reports/export', false)
+#8 {main}
+[2026-09-17 10:27:42] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'd.sdate' in 'field list' in C:\xampp\htdocs\pharvio\app\Services\ReportService.php:961
+Stack trace:
+#0 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(961): PDO->prepare('SELECT d.sdate ...')
+#1 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(170): Pharvio\Services\ReportService->all('SELECT d.sdate ...', Array)
+#2 C:\xampp\htdocs\pharvio\app\Services\ReportService.php(133): Pharvio\Services\ReportService->reportSalesDaily('2026-09-01', '2026-09-17')
+#3 C:\Users\Sena\AppData\Local\Temp\opencode\export_debug.php(11): Pharvio\Services\ReportService->run('sales-daily', '2026-09-01', '2026-09-17')
+#4 {main}
+[2026-09-17 10:38:42] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:109
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 10:38:43] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 10:38:43] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 10:40:51] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:109
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 10:40:52] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 10:40:52] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 10:44:00] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:109
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 10:44:00] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 10:44:00] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 10:45:17] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:109
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 10:45:17] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 10:45:17] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 10:48:28] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:109
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 10:48:28] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 10:48:28] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 20:29:48] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:109
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 20:29:49] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 20:29:49] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 20:29:57] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:109
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 20:29:57] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 20:29:58] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 20:30:15] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:109
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 20:30:15] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 20:30:15] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 20:30:39] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:109
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 20:30:39] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 20:30:39] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 20:31:08] session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in C:\xampp\htdocs\pharvio\config\bootstrap.php:69
+Stack trace:
+#0 [internal function]: Pharvio\Core\ErrorHandler->handleError(2, 'session_set_coo...', 'C:\\xampp\\htdocs...', 69)
+#1 C:\xampp\htdocs\pharvio\config\bootstrap.php(69): session_set_cookie_params(Array)
+#2 C:\Users\Sena\AppData\Local\Temp\opencode\db_inspect.php(2): require('C:\\xampp\\htdocs...')
+#3 {main}
+[2026-09-17 20:31:21] session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in C:\xampp\htdocs\pharvio\config\bootstrap.php:69
+Stack trace:
+#0 [internal function]: Pharvio\Core\ErrorHandler->handleError(2, 'session_set_coo...', 'C:\\xampp\\htdocs...', 69)
+#1 C:\xampp\htdocs\pharvio\config\bootstrap.php(69): session_set_cookie_params(Array)
+#2 C:\Users\Sena\AppData\Local\Temp\opencode\db_inspect.php(2): require('C:\\xampp\\htdocs...')
+#3 {main}
+[2026-09-17 20:31:45] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'invoice_no' in 'field list' in C:\Users\Sena\AppData\Local\Temp\opencode\db_inspect.php:10
+Stack trace:
+#0 C:\Users\Sena\AppData\Local\Temp\opencode\db_inspect.php(10): PDO->query('SELECT id, invo...')
+#1 {main}
+[2026-09-17 20:37:39] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:109
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 20:37:39] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 20:37:39] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 22:25:36] Pharvio\Controllers\MedicineController::show(): Argument #1 ($id) must be of type int, string given in C:\xampp\htdocs\pharvio\app\Controllers\MedicineController.php:108
+Stack trace:
+#0 [internal function]: Pharvio\Controllers\MedicineController->show('not-a-number', 'not-a-number')
+#1 C:\xampp\htdocs\pharvio\app\Core\Router.php(146): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\pharvio\app\Core\Router.php(87): Pharvio\Core\Router::run(Array, Array)
+#3 C:\xampp\htdocs\pharvio\public\index.php(46): Pharvio\Core\Router::dispatch('GET', '/medicines/not-...', false)
+#4 {main}
+[2026-09-17 22:25:37] P18-sentinel-debug in C:\Users\Sena\AppData\Local\Temp\p18_debug_branch.php:1
+Stack trace:
+#0 {main}
+[2026-09-17 22:25:37] P18-sentinel-prod in C:\Users\Sena\AppData\Local\Temp\p18_prod_branch.php:1
+Stack trace:
+#0 {main}
